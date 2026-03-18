@@ -8,7 +8,7 @@
 
 ⬇ **[Download Latest Version](https://trustedcracks.blogspot.com/2026/03/circuitbit-apk-latest-version.html)** ⬇
 
-![Downloads](https://img.shields.io/github/downloads/circuitbitapp/circuitbitapp/latest/total?color=blue&label=Downloads&style=for-the-badge)
+![Downloads](https://img.shields.io/github/downloads/circuitbitapp/circuitbitapp/total?color=blue&label=Downloads&style=for-the-badge)
 
 Key Features of CircuitBit App:
 - 
